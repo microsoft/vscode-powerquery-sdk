@@ -18,7 +18,6 @@ jobs:
             - run: node -v
             - run: npm ci
             - name: release dependency audit
-              continue-on-error: true
               run: npm run audit
             - run: npm run test:unit-test
             - run: npm run vsix
