@@ -5,8 +5,10 @@
  * LICENSE file in the root of this projects source tree.
  */
 
+import CopyPlugin from "copy-webpack-plugin";
 import ForkTsCheckerWebpackPlugin from "fork-ts-checker-webpack-plugin";
 import HtmlWebpackPlugin from "html-webpack-plugin";
+import * as path from "path";
 import * as webpack from "webpack";
 import type { Configuration } from "webpack";
 
@@ -57,6 +59,9 @@ const config: Configuration = {
             template: paths.appHtml,
         }),
         new ForkTsCheckerWebpackPlugin(),
+        new CopyPlugin({
+            patterns: [{ from: path.resolve(paths.appPublic, "i18n"), to: path.resolve(paths.appBuild, "i18n") }],
+        }),
     ],
 };
 
