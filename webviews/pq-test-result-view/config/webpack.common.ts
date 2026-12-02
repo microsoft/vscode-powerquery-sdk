@@ -44,10 +44,13 @@ const config: Configuration = {
                 test: /\.tsx?$/,
                 exclude: /node_modules/,
                 use: {
-                    loader: "babel-loader",
+                    loader: "ts-loader",
                     options: {
-                        presets: ["@babel/preset-env", "@babel/preset-react", "@babel/preset-typescript"],
-                        plugins: ["@babel/plugin-transform-runtime", "@babel/plugin-transform-class-properties"],
+                        configFile: paths.appTsConfig,
+                        transpileOnly: true,
+                        compilerOptions: {
+                            noEmit: false,
+                        },
                     },
                 },
             },

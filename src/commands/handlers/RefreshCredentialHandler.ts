@@ -25,9 +25,10 @@ export interface RefreshCredentialResult {
  * Handler for refreshing credentials
  * Contains pure business logic that can be unit tested
  */
-export class RefreshCredentialHandler
-    implements ICommandHandler<RefreshCredentialParams, CommandResult<RefreshCredentialResult>>
-{
+export class RefreshCredentialHandler implements ICommandHandler<
+    RefreshCredentialParams,
+    CommandResult<RefreshCredentialResult>
+> {
     constructor(private readonly pqTestService: IPQTestService) {}
 
     /**

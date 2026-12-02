@@ -31,8 +31,8 @@ import {
     PqTestExecutableOnceTaskQueueEvents,
 } from "../../pqTestConnector/PqTestExecutableOnceTask";
 import { PqTestExecutableTaskQueue } from "../../pqTestConnector/PqTestExecutableTaskQueue";
-import { inferAnyGeneralErrorString } from "../../pqTestConnector/PqTestTaskUtils";
 import * as taskUtils from "../../pqTestConnector/PqTestTaskUtils";
+import { inferAnyGeneralErrorString } from "../../pqTestConnector/PqTestTaskUtils";
 import { TestRunExecutor } from "../../testing/pqtest-adapter/TestRunExecutor";
 import * as testSettingsUtils from "../../testing/pqtest-adapter/utils/testSettingsUtils";
 import { findExecutable } from "../../utils/executables";

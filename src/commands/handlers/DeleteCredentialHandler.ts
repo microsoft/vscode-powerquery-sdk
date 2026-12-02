@@ -25,9 +25,10 @@ export interface DeleteCredentialResult {
  * Handler for deleting credentials
  * Contains pure business logic that can be unit tested
  */
-export class DeleteCredentialHandler
-    implements ICommandHandler<DeleteCredentialParams, CommandResult<DeleteCredentialResult>>
-{
+export class DeleteCredentialHandler implements ICommandHandler<
+    DeleteCredentialParams,
+    CommandResult<DeleteCredentialResult>
+> {
     constructor(private readonly pqTestService: IPQTestService) {}
 
     /**

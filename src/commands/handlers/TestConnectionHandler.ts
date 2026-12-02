@@ -25,9 +25,10 @@ export interface TestConnectionResult {
  * Handler for testing connection
  * Contains pure business logic that can be unit tested
  */
-export class TestConnectionHandler
-    implements ICommandHandler<TestConnectionParams, CommandResult<TestConnectionResult>>
-{
+export class TestConnectionHandler implements ICommandHandler<
+    TestConnectionParams,
+    CommandResult<TestConnectionResult>
+> {
     constructor(private readonly pqTestService: IPQTestService) {}
 
     /**

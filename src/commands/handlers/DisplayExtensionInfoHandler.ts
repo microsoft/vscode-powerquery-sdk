@@ -25,9 +25,10 @@ export interface DisplayExtensionInfoResult {
  * Handler for displaying extension information
  * Contains pure business logic that can be unit tested
  */
-export class DisplayExtensionInfoHandler
-    implements ICommandHandler<DisplayExtensionInfoParams, CommandResult<DisplayExtensionInfoResult>>
-{
+export class DisplayExtensionInfoHandler implements ICommandHandler<
+    DisplayExtensionInfoParams,
+    CommandResult<DisplayExtensionInfoResult>
+> {
     constructor(private readonly pqTestService: IPQTestService) {}
 
     /**

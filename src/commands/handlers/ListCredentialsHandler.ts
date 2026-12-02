@@ -25,9 +25,10 @@ export interface ListCredentialsResult {
  * Handler for listing credentials
  * Contains pure business logic that can be unit tested
  */
-export class ListCredentialsHandler
-    implements ICommandHandler<ListCredentialsParams, CommandResult<ListCredentialsResult>>
-{
+export class ListCredentialsHandler implements ICommandHandler<
+    ListCredentialsParams,
+    CommandResult<ListCredentialsResult>
+> {
     constructor(private readonly pqTestService: IPQTestService) {}
 
     /**
