@@ -22,9 +22,8 @@ const reactPlugin: RecommendedPlugin = require("eslint-plugin-react");
 const reactHooksPlugin: ESLint.Plugin = require("eslint-plugin-react-hooks");
 const typescript: RecommendedPlugin = require("@typescript-eslint/eslint-plugin");
 const typescriptParser: Linter.Parser = require("@typescript-eslint/parser");
-const reactHooksRules: Linter.RulesRecord = (
-    reactHooksPlugin.configs?.["recommended-latest-legacy"] as Linter.LegacyConfig
-).rules as Linter.RulesRecord;
+const reactHooksRules: Linter.RulesRecord = (reactHooksPlugin.configs?.["recommended-latest"] as Linter.LegacyConfig)
+    .rules as Linter.RulesRecord;
 
 const config: Linter.Config[] = [
     {
